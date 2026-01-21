@@ -248,7 +248,7 @@ const Header = () => {
                   </m.a>
                 ))}
                 <a
-                  href="https://drive.google.com/file/d/1RkY7D5hXqzqipMtWwxga84YCT9GFqkix/view" // Replace this with your actual resume URL
+                  href="https://drive.google.com/file/d/18u3jh1n_kyP6KcNfbZ8hkO3DZdylPQMz/view?usp=sharing"// Replace this with your actual resume URL
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Resume-Link"
