@@ -136,7 +136,7 @@ const EntryAnimation = () => {
       <div className="mx-auto w-full h-[400px] md:h-[500px] relative">
         <div className="relative flex justify-center items-start mx-auto w-[300px] h-[300px] md:w-[500px] md:h-[500px] md:top-14 top-14">
           <Image
-            src="/man2.webp"
+            src="/man.png"
             alt="Portfolio Entry Image"
             width={400}
             height={400}
