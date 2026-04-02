@@ -33,7 +33,7 @@ export default function RootLayout({
           name="google-site-verification"
           content="Y-85O6uKIPeXDsk1vg-F_bJHraA5zc9wTJUhv5X5kwQ"
         />
-        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" href="/facicon2.ico" />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}

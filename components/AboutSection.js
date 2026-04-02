@@ -181,7 +181,7 @@ const AboutSection = () => {
                   <Image
                     width={100}
                     height={100}
-                    src="/d.jpg"
+                    src="/dhanush.jpeg"
                     alt="Developer profile"
                     className="w-full h-full object-cover"
                     loading="lazy"
